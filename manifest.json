@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GRF Dark Mode",
+  "version": "1.0.0",
+  "description": "Tamna tema za sajt Građevinskog fakulteta u Beogradu (web1.grf.bg.ac.rs).",
+  "content_scripts": [
+    {
+      "matches": ["https://web1.grf.bg.ac.rs/*"],
+      "css": ["dark.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+/* ==UserStyle==
+@name           GRF Dark Mode
+@namespace      github.com/TVOJE-GITHUB-IME/darkmode_grf
+@version        1.0.0
+@description    Tamna tema za sajt Građevinskog fakulteta u Beogradu (web1.grf.bg.ac.rs).
+@author         TVOJE-GITHUB-IME
+@license        MIT
+@homepageURL    https://github.com/TVOJE-GITHUB-IME/darkmode_grf
+@updateURL      https://raw.githubusercontent.com/TVOJE-GITHUB-IME/darkmode_grf/main/grf-dark.user.css
+==/UserStyle== */
+
+@-moz-document domain("web1.grf.bg.ac.rs") {
+  html {
+    filter: invert(1) hue-rotate(180deg);
+    background: #e8e8e8;
+  }
+
+  img,
+  video,
+  picture,
+  canvas,
+  iframe,
+  svg image,
+  [style*="background-image"] {
+    filter: invert(1) hue-rotate(180deg);
+  }
+
+  [style*="background-image"] img,
+  picture img {
+    filter: none;
+  }
+}

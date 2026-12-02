@@ -1,0 +1,30 @@
+/* GRF Dark Mode
+   Pristup: invertujemo celu stranu, vratimo nijanse (hue-rotate),
+   a slike i pozadine-slike invertujemo drugi put da izgledaju normalno. */
+
+html {
+  filter: invert(1) hue-rotate(180deg);
+  background: #ffffff; /* posle inverzije postaje tamna pozadina */
+}
+
+/* Medijski sadržaj: dvostruka inverzija = originalni izgled */
+img,
+video,
+picture,
+canvas,
+iframe,
+svg image,
+[style*="background-image"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Slika unutar elementa koji je već ponovo invertovan ne sme da se invertuje treći put */
+[style*="background-image"] img,
+picture img {
+  filter: none;
+}
+
+/* Malo blaži kontrast: čisto crna pozadina je naporna za oči */
+html {
+  background: #e8e8e8;
+}
